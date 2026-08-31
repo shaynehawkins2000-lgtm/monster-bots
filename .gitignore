@@ -1,0 +1,14 @@
+/build/
+/quake2/build/
+/.zig-cache/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.pdb
+*.s
+*.map
+*.so
+*.dylib

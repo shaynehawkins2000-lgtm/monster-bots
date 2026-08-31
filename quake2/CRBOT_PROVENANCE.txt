@@ -1,0 +1,11 @@
+CRBot source provenance
+=======================
+
+The CRBot sources used as the starting point for this Quake II game-module
+tree were put into the public domain by Mike Malakhov in May 2000. The source
+archive's README2 identified the historical project site as
+http://crbot.nikto.net/.
+
+Purge Bot retains the Quake II/CTF base and `.crn` route-file compatibility,
+but the original CRBot bot AI, menu, and team-order implementation have been
+removed and replaced.
